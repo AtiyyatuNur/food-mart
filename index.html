@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temi's Food Mart</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="header">
+      <h1>WELCOME TO TEMI'S FOOD MART</h1>
+      <p>... GET YOUR PROVISION WITH EASE....</p>
+      <div class="cart-icon">🛒 <span class="cart-count">0</span></div>
+    </div>
+
+    <section class="food" id="food">
+      <div class="food-container">
+        <h2>AVAILABLE STUFFS</h2>
+        <div class="food-grid">
+          <div class="food-item">
+            <img src="rice.jpg" alt="Rice" />
+            <div class="food-item-content">
+              <h3>Rice</h3>
+              <p>High quality rice for your meals.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="1kg-4500">1kg - ₦4,500</option>
+                  <option value="2kg-9000">2kg - ₦9,000</option>
+                  <option value="5kg-22000">5kg - ₦22,000</option>
+                  <option value="fullBag-75000">Full Bag - ₦75,000</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="beans.jpg" alt="Beans" />
+            <div class="food-item-content">
+              <h3>Beans</h3>
+              <p>Fresh and healthy beans.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="1kg-3500">1kg - ₦3,500</option>
+                  <option value="2kg-7000">2kg - ₦7,000</option>
+                  <option value="5kg-17000">5kg - ₦17,000</option>
+                  <option value="fullBag-65000">Full Bag - ₦65,000</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="noodles.jpg" alt="Noodles" />
+            <div class="food-item-content">
+              <h3>Noodles</h3>
+              <p>Delicious instant noodles.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="table-10500">Indomie Table - ₦10,500</option>
+                  <option value="superpack-14500">
+                    Indomie Superpack - ₦14,500
+                  </option>
+                  <option value="hungryman-16500">
+                    Indomie Hungryman - ₦16,500
+                  </option>
+                  <option value="miemie-8800">Miemie - ₦8,800</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="garri.jpg" alt="Garri" />
+            <div class="food-item-content">
+              <h3>Garri</h3>
+              <p>Ultimate Life Saver.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="grade1-8500">Grade 1 - ₦8,500</option>
+                  <option value="grade2-7000">Grade 2 - ₦7,000</option>
+                  <option value="grade3-5000">Grade 3 - ₦5,000</option>
+                  <option value="grade4-3800">Grade 4 - ₦3,800</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="palm-oil.jpg" alt="Palm Oil" />
+            <div class="food-item-content">
+              <h3>Palm Oil</h3>
+              <p>Pure red palm oil.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="1litre-2500">1 Litre - ₦2,500</option>
+                  <option value="2litre-4800">2 Litres - ₦4,800</option>
+                  <option value="5litre-11000">5 Litres - ₦11,000</option>
+                  <option value="25litre-50000">25 Litres - ₦50,000</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="groundnut-oil.jpg" alt="Groundnut Oil" />
+            <div class="food-item-content">
+              <h3>Groundnut Oil</h3>
+              <p>Pure groundnut cooking oil.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="1litre-3000">1 Litre - ₦3,000</option>
+                  <option value="2litre-5800">2 Litres - ₦5,800</option>
+                  <option value="5litre-14000">5 Litres - ₦14,000</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="spaghetti.jpg" alt="Spaghetti" />
+            <div class="food-item-content">
+              <h3>Spaghetti</h3>
+              <p>Premium pasta for your meals.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="500g-800">500g - ₦800</option>
+                  <option value="1kg-1500">1kg - ₦1,500</option>
+                  <option value="carton-18000">1 Carton - ₦18,000</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="sugar.jpg" alt="Sugar" />
+            <div class="food-item-content">
+              <h3>Sugar</h3>
+              <p>Pure white granulated sugar.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="1kg-1200">1kg - ₦1,200</option>
+                  <option value="2kg-2300">2kg - ₦2,300</option>
+                  <option value="5kg-5500">5kg - ₦5,500</option>
+                  <option value="50kg-45000">50kg Bag - ₦45,000</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="salt.jpg" alt="Salt" />
+            <div class="food-item-content">
+              <h3>Salt</h3>
+              <p>Iodized table salt.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="500g-300">500g - ₦300</option>
+                  <option value="1kg-550">1kg - ₦550</option>
+                  <option value="25kg-10000">25kg Bag - ₦10,000</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="tomato-paste.jpg" alt="Tomato Paste" />
+            <div class="food-item-content">
+              <h3>Tomato Paste</h3>
+              <p>Rich tomato concentrate.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="sachet-200">Sachet - ₦200</option>
+                  <option value="tin-1500">Tin - ₦1,500</option>
+                  <option value="carton-18000">1 Carton - ₦18,000</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="milk.jpg" alt="Milk" />
+            <div class="food-item-content">
+              <h3> Milk</h3>
+              <p>Full cream evaporated milk.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="sachet-400">Sachet - ₦400</option>
+                  <option value="tin-3500">Tin (400g) - ₦3,500</option>
+                  <option value="tin-6500">Tin (900g) - ₦6,500</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="milo.jpg" alt="Milo" />
+            <div class="food-item-content">
+              <h3>Milo</h3>
+              <p>Chocolate malt drink.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="sachet-300">Sachet - ₦300</option>
+                  <option value="tin-2800">Tin (400g) - ₦2,800</option>
+                  <option value="tin-5500">Tin (900g) - ₦5,500</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="cereals.jpg" alt="cereals" />
+            <div class="food-item-content">
+              <h3>Cereals</h3>
+              <p>Rich viber cereals.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="sachet-500">Sachet - ₦500</option>
+                  <option value="tin-7800">Tin (400g) - ₦7,800</option>
+                  <option value="tin-10500">Tin (900g) - ₦10,500</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="chips.jpg" alt="chips" />
+            <div class="food-item-content">
+              <h3>Chips</h3>
+              <p>Rich, Tasty and Crunchy.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="sachet-200">Sachet - ₦200</option>
+                  <option value="jar-3500">Jar (400g) - ₦3,500</option>
+                  <option value="jar-6000">Jar (900g) - ₦6,000</option>
+                  <option value="full-paint-9000">Full paint - ₦9,000</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+
+          <div class="food-item">
+            <img src="detergents.jpg" alt="detergents" />
+            <div class="food-item-content">
+              <h3>Detergents</h3>
+              <p>Foamy with Rich Scents.</p>
+              <div class="quantity-options">
+                <label>Select Quantity:</label>
+                <select class="quantity-select">
+                  <option value="sachet-200">Sachet - ₦200</option>
+                  <option value="1kg-1500">1kg - ₦1,500</option>
+                  <option value="2kg-2500">2kg - ₦2,500</option>
+                </select>
+              </div>
+              <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CART SECTION -->
+    <section class="cart-section hidden" id="cartSection">
+      <div class="cart-container">
+        <h2>
+          <button class="back-to-shop-btn" id="backToShopHeaderBtn">
+            ← Back to Shop
+          </button>
+          <span>🛒 SHOPPING CART</span>
+          <span></span>
+        </h2>
+        <div id="cart-items">
+          <div class="back-to-shop-container">
+            <p class="empty-cart">Your cart is empty. Start shopping!</p>
+            <button class="back-to-shop-btn" id="backToShopBtn">
+              Back to Shop
+            </button>
+          </div>
+        </div>
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>Subtotal:</span>
+            <span id="subtotal">₦0</span>
+          </div>
+          <div class="summary-row discount-row">
+            <span>Discount:</span>
+            <span id="discount">₦0</span>
+          </div>
+          <hr />
+          <div class="summary-row total-row">
+            <span><strong>Amount Due:</strong></span>
+            <span id="amount-due"><strong>₦0</strong></span>
+          </div>
+          <button class="checkout-btn">Proceed to Checkout</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAYMENT SECTION -->
+    <section class="payment-section hidden" id="paymentSection">
+      <div class="payment-container">
+        <h2> Complete Your Order</h2>
+        <p class="payment-subtitle">
+          Fill in your details and choose payment method
+        </p>
+
+        <div class="total-display">
+          <span>Total Amount:</span>
+          <span id="payment-total" class="total-amount">₦0</span>
+          <div class="account-details">
+            <span><strong>Account Number:</strong> 1234567890</span>
+            <span><strong>Account Name:</strong> Atiyyatu Nur</span>
+          </div>
+        </div>
+
+        <form id="paymentForm" class="payment-form">
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input
+              type="text"
+              id="fullName"
+              placeholder="Enter your full name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              placeholder="e.g., 08012345678"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="address">Delivery Address</label>
+            <textarea
+              id="address"
+              rows="3"
+              placeholder="Enter your complete delivery address"
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>Select Payment Method</label>
+            <div class="payment-options">
+              <div class="payment-option" data-method="remita">
+                <div class="payment-option-icon">💳</div>
+                <div class="payment-option-title">Remita</div>
+                <div class="payment-option-desc">Pay with Remita</div>
+              </div>
+              <div class="payment-option" data-method="transfer">
+                <div class="payment-option-icon">🏦</div>
+                <div class="payment-option-title">Bank Transfer</div>
+                <div class="payment-option-desc">Direct transfer</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- REMITA PAYMENT -->
+          <div class="remita-payment" id="remitaPayment">
+            <div class="remita-info">
+              <h3> Remita Payment Details</h3>
+              <div class="remita-details">
+                <p><strong>Merchant:</strong> Temi's Food Mart</p>
+                <p>
+                  <strong>Amount:</strong> <span id="remita-amount">₦0</span>
+                </p>
+                <div class="rrr-code" id="rrrCode">Loading...</div>
+                <p style="font-size: 0.85rem; color: #7a6856">
+                  RRR (Remita Retrieval Reference)
+                </p>
+              </div>
+              <div class="payment-instructions">
+                <h4>How to Pay:</h4>
+                <ol>
+                  <li>Copy the RRR code above</li>
+                  <li>Visit any bank, ATM, or use your banking app</li>
+                  <li>Select "Remita Payment"</li>
+                  <li>Enter the RRR code</li>
+                  <li>Complete the payment</li>
+                  <li>Click "I Have Paid" button below</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <!-- BANK TRANSFER PAYMENT -->
+          <div class="transfer-payment" id="transferPayment">
+            <div class="bank-details">
+              <h3>🏦 Bank Transfer Details:</h3>
+              <div class="bank-info">
+                <p><strong>Bank:</strong> Opay</p>
+                <p><strong>Account Name:</strong> Temi's Food Mart</p>
+                <p><strong>Account Number:</strong> 8117928430</p>
+                <p class="amount-highlight">
+                  Amount: <span id="bank-amount">₦0</span>
+                </p>
+              </div>
+            </div>
+            <div class="important-note">
+              <p class="note-title"> Important:</p>
+              <ol>
+                <li>
+                  Transfer <strong id="note-amount">₦0</strong> to the bank
+                  account above
+                </li>
+                <li>Use your <strong>phone number</strong> as reference</li>
+                <li>Click "I Have Paid" after transferring</li>
+                <li>Your order will be delivered after payment confirmation</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="form-buttons">
+            <button type="button" class="cancel-btn" id="cancelPaymentBtn">
+              Cancel
+            </button>
+            <button
+              type="submit"
+              class="submit-btn"
+              id="submitPaymentBtn"
+              disabled
+            >
+              I Have Paid
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- SUCCESS SECTION -->
+    <section class="success-section hidden" id="successSection">
+      <div class="success-container">
+        <div class="success-icon">✅</div>
+        <h2>Order Received!</h2>
+        <p class="success-amount">
+          Amount: <strong id="success-total">₦0</strong>
+        </p>
+        <p class="thank-you">
+          Thank you, <span id="customer-name">Customer</span>!
+        </p>
+
+        <div class="order-summary">
+          <h3>Order Summary:</h3>
+          <p><strong>Name:</strong> <span id="summary-name"></span></p>
+          <p><strong>Phone:</strong> <span id="summary-phone"></span></p>
+          <p>
+            <strong>Address:</strong><br /><span id="summary-address"></span>
+          </p>
+          <p class="payment-method">
+             <strong>Payment:</strong> Bank Transfer
+          </p>
+        </div>
+
+        <div class="next-steps">
+          <p class="steps-title"> Next Steps:</p>
+          <ol>
+            <li>We will verify your payment within 1-2 hours</li>
+            <li>You will receive a confirmation call</li>
+            <li>
+              Your order will be delivered within 24-48 hours after payment
+              confirmation
+            </li>
+          </ol>
+        </div>
+
+        <p class="reference-number">
+          Reference Number: <span id="refNumber"></span>
+        </p>
+
+        <button class="done-btn" id="doneBtn">Done</button>
+      </div>
+    </section>
+  </body>
+</html>
